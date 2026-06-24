@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №5 | Робота із вводом користувача у JavaScript</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="background-decorations">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <div class="app-container">
+        <header class="header card animate-slide-down">
+            <div class="header-logo">
+                <span class="gradient-text text-glow">JS-DOM Workspace</span>
+            </div>
+            <div class="header-info">
+                <h1>Лабораторна робота №5</h1>
+                <p>Робота із вводом користувача у JavaScript. Частина 1</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Card 1: Interactive Input and Greeting -->
+            <section class="card animate-fade-in delay-1" id="interactive-section">
+                <h2 class="card-title">
+                    <span class="title-icon">👋</span> 
+                    <span id="title">Динамічне привітання</span>
+                </h2>
+                <p class="card-description">Введіть своє ім'я у поле нижче. Якщо ви введете <strong>"student"</strong>, заголовок картки динамічно доповниться секретним повідомленням!</p>
+                
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Введіть ваше ім'я..." autocomplete="off">
+                    <button id="say-hello-btn" class="btn-primary">Привітатися</button>
+                </div>
+
+                <div id="content" class="output-container">
+                    <p class="placeholder-text">Результат очікує на ваш ввід...</p>
+                </div>
+            </section>
+
+            <!-- Card 2: Interactive Mouse Tracker -->
+            <section class="card animate-fade-in delay-2" id="tracker-section">
+                <h2 class="card-title">
+                    <span class="title-icon">🖱️</span>
+                    <span>Координати курсору</span>
+                </h2>
+                <p class="card-description">Затисніть клавішу <kbd class="kbd-key">Shift</kbd> і рухайте мишкою по екрану. Координати будуть оновлюватися в реальному часі та виводитися в консоль браузера.</p>
+                
+                <div class="coords-display">
+                    <div class="coord-box">
+                        <span class="coord-label">X-Coordinate (clientX)</span>
+                        <span class="coord-value" id="coord-x">--</span>
+                    </div>
+                    <div class="coord-box">
+                        <span class="coord-label">Y-Coordinate (clientY)</span>
+                        <span class="coord-value" id="coord-y">--</span>
+                    </div>
+                </div>
+
+                <div class="status-indicator">
+                    <span class="status-dot" id="shift-status-dot"></span>
+                    <span class="status-text" id="shift-status-text">Shift не натиснуто</span>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer card animate-slide-up">
+            <p>&copy; 2026 Михайло. Усі права захищені. Лабораторна робота №5.</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
